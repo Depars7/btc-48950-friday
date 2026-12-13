@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Writes one Bitcoin price call for next Friday to entry.txt."""
+"""Writes one Bitcoin price call for next Friday to entry.txt.
+
+The call rests on positioning, not momentum: crowded shorts plus thin
+holiday books leave little supply above the first green candle.
+"""
 import os
 
 LINE = (
